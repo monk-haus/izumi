@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { ArrowSquareOut } from "phosphor-react";
 
 export default function Footer() {
   const [isMobile, setIsMobile] = useState(false);
@@ -68,11 +69,11 @@ export default function Footer() {
             <div className="text-center">
               <p className="font-manrope uppercase text-xs text-[#8A939E] mb-4">CONNECT</p>
               <div className="flex items-center justify-center gap-6">
-                <a href="#" className="text-[#B0B3B8] hover:text-[#F2F2F2] transition-colors text-lg">
-                  Instagram ↗
+                <a href="#" className="text-[#B0B3B8] hover:text-[#F2F2F2] transition-colors text-lg flex items-center gap-1">
+                  Instagram <ArrowSquareOut size={16} weight="regular" />
                 </a>
-                <a href="#" className="text-[#B0B3B8] hover:text-[#F2F2F2] transition-colors text-lg">
-                  Facebook ↗
+                <a href="#" className="text-[#B0B3B8] hover:text-[#F2F2F2] transition-colors text-lg flex items-center gap-1">
+                  Facebook <ArrowSquareOut size={16} weight="regular" />
                 </a>
               </div>
             </div>
@@ -166,8 +167,12 @@ export default function Footer() {
             <div>
               <p className="font-manrope uppercase text-xs text-[#8A939E] mb-4">CONNECT</p>
               <div className="font-manrope text-sm text-[#B0B3B8] leading-relaxed space-y-2">
-                <a href="#" className="block hover:text-[#F2F2F2] transition-colors">Instagram ↗</a>
-                <a href="#" className="block hover:text-[#F2F2F2] transition-colors">Facebook ↗</a>
+                <a href="#" className="block hover:text-[#F2F2F2] transition-colors flex items-center gap-1">
+                  Instagram <ArrowSquareOut size={14} weight="regular" />
+                </a>
+                <a href="#" className="block hover:text-[#F2F2F2] transition-colors flex items-center gap-1">
+                  Facebook <ArrowSquareOut size={14} weight="regular" />
+                </a>
               </div>
             </div>
 
@@ -298,8 +303,12 @@ export default function Footer() {
           <div>
             <p className="font-manrope uppercase text-xs text-[#8A939E] mb-4">CONNECT</p>
             <div className="font-manrope text-sm text-[#B0B3B8] leading-relaxed space-y-2 mb-6">
-              <a href="#" className="block hover:text-[#F2F2F2] transition-colors">Instagram ↗</a>
-              <a href="#" className="block hover:text-[#F2F2F2] transition-colors">Facebook ↗</a>
+              <a href="#" className="block hover:text-[#F2F2F2] transition-colors flex items-center gap-1">
+                Instagram <ArrowSquareOut size={14} weight="regular" />
+              </a>
+              <a href="#" className="block hover:text-[#F2F2F2] transition-colors flex items-center gap-1">
+                Facebook <ArrowSquareOut size={14} weight="regular" />
+              </a>
             </div>
             <div className="font-manrope text-xs text-[#8A939E] space-y-1">
               <a href="#" className="block hover:text-[#B0B3B8] transition-colors">Privacy Policy</a>

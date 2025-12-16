@@ -96,10 +96,10 @@ export default function MobileNavOverlay({ isOpen, onClose }: MobileNavOverlayPr
         </div>
         <footer className="pb-8 text-center">
           <p className="text-[#8A939E] font-manrope text-sm mb-2">
-            123 Restaurant Street, City
+            Strada Lipscani 40, Craiova 200731
           </p>
           <a
-            href="tel:+1234567890"
+            href="tel:0774436083"
             className="text-[#8A939E] font-manrope text-sm hover:text-[#F2F2F2] transition-colors"
           >
             Call Us
